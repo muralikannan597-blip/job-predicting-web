@@ -16,33 +16,35 @@ This is a full-stack job prediction web application with a React frontend and Py
 ## Tech Stack
 
 - **Frontend**: React, Vite, CSS
-- **Backend**: Python, FastAPI, scikit-learn
-- **Database**: SQLite
+- **Backend**: Python, FastAPI, MongoDB
+- **Database**: MongoDB
 - **ML**: Random Forest Classifier
 
 ## Quick Start
 
-1. Clone the repository:
+1. **Install MongoDB**: Make sure MongoDB is installed and running locally on `mongodb://localhost:27017`
+
+2. Clone the repository:
    ```bash
    git clone https://github.com/muralikannan597-blip/job-predicting-web.git
    cd final-job-prediction--main
    ```
 
-2. Set up the backend:
+3. Set up the backend:
    ```bash
    cd backend
    pip install -r requirements.txt
    python main.py
    ```
 
-3. Set up the frontend (in a new terminal):
+4. Set up the frontend (in a new terminal):
    ```bash
    cd frontend
    npm install
    npm run dev
    ```
 
-4. Open http://localhost:5173 in your browser
+5. Open http://localhost:5173 in your browser
 
 ## Project Structure
 
