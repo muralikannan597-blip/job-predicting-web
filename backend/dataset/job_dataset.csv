@@ -1,0 +1,58 @@
+degree,specialization,cgpa,job_role
+B.Tech,Computer Science,8.5,Data Scientist
+B.Tech,Computer Science,7.8,Software Developer
+B.Tech,Computer Science,8.1,ML Engineer
+B.Tech,Computer Science,7.2,Backend Developer
+B.Tech,Computer Science,7.6,Frontend Developer
+B.Tech,Information Technology,8.2,Backend Developer
+B.Tech,Information Technology,7.5,Network Engineer
+B.Tech,Information Technology,7.9,System Administrator
+B.Tech,Information Technology,8.0,Cloud Engineer
+B.Tech,Information Technology,7.4,DevOps Engineer
+B.Tech,Artificial Intelligence,8.6,ML Engineer
+B.Tech,Artificial Intelligence,8.8,Data Scientist
+B.Tech,Artificial Intelligence,8.2,AI Engineer
+B.Tech,Artificial Intelligence,7.9,Research Engineer
+B.Tech,Electronics,7.5,Embedded Engineer
+B.Tech,Electronics,7.8,Hardware Engineer
+B.Tech,Electronics,8.0,IoT Engineer
+B.Tech,Electronics,7.4,Robotics Engineer
+B.Tech,Mechanical,7.6,Design Engineer
+B.Tech,Mechanical,7.9,Production Engineer
+B.Tech,Mechanical,8.1,Automobile Engineer
+B.Tech,Civil,7.3,Site Engineer
+B.Tech,Civil,7.8,Structural Engineer
+B.Tech,Civil,8.0,Construction Manager
+B.Sc,Statistics,8.0,Data Analyst
+B.Sc,Statistics,8.3,Data Scientist
+B.Sc,Statistics,7.7,Business Analyst
+B.Sc,Mathematics,7.6,Data Analyst
+B.Sc,Mathematics,7.9,Quantitative Analyst
+B.Sc,Mathematics,8.1,Research Analyst
+B.Sc,Physics,7.4,Research Assistant
+B.Sc,Physics,7.8,Lab Technician
+B.Sc,Physics,8.0,Data Analyst
+B.Com,Finance,8.3,Financial Analyst
+B.Com,Finance,7.9,Investment Analyst
+B.Com,Finance,7.5,Banking Associate
+B.Com,Accounting,7.9,Accountant
+B.Com,Accounting,8.2,Auditor
+B.Com,Accounting,7.6,Tax Consultant
+MBA,Marketing,8.1,Marketing Manager
+MBA,Marketing,7.7,Brand Manager
+MBA,Marketing,7.9,Digital Marketing Specialist
+MBA,Finance,8.4,Investment Banker
+MBA,Finance,7.8,Financial Analyst
+MBA,Finance,7.6,Risk Analyst
+MBA,HR,7.7,HR Manager
+MBA,HR,7.9,Talent Acquisition Manager
+MBA,HR,7.5,HR Analyst
+BCA,Computer Applications,8.2,Software Developer
+BCA,Computer Applications,7.6,Web Developer
+BCA,Computer Applications,7.9,Frontend Developer
+BCA,Computer Applications,7.4,Backend Developer
+M.Tech,Artificial Intelligence,8.7,ML Engineer
+M.Tech,Artificial Intelligence,8.9,AI Scientist
+M.Tech,Data Science,8.8,Data Scientist
+M.Tech,Data Science,8.6,Machine Learning Engineer
+M.Tech,Data Science,8.4,Data Engineer
